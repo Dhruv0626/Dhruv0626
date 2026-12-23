@@ -73,7 +73,7 @@ I'm an MCA student and Full-Stack Developer interested in building practical, us
 
 ## 🚀 Featured Projects
 
-### 📚 01. FindBooks – Online Book Marketplace
+### 📚 01. FindBooks – Online Book Store with Reselling Books 
 
 A MERN-based marketplace for buying and reselling new and used books.
 
@@ -91,7 +91,7 @@ A MERN-based marketplace for buying and reselling new and used books.
 
 ---
 
-### 🚗 02. RouteMate – Passenger and Driver Coordination Platform
+### 🚗 02. RouteMate - Pre-Scheduled Ride Booking & Route Management System
 
 A ride coordination application connecting passengers with drivers travelling on compatible planned routes.
 
@@ -109,7 +109,7 @@ A ride coordination application connecting passengers with drivers travelling on
 
 ---
 
-### 🍔 03. StreetBites – Hyperlocal Street Food Platform
+### 03. StreetBites — local Multi-Stall Street Food Ordering & Delivery Platform
 
 A multi-vendor food ordering platform designed around local street-food clusters and multiple food stalls.
 
