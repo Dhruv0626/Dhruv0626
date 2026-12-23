@@ -51,7 +51,7 @@ I'm an MCA student and Full-Stack Developer interested in building practical, us
 ### Database & Cloud
 
 <p>
-  <img src="https://skillicons.dev/icons?i=mongodb,mysql,firebase" alt="MongoDB MySQL Firebase"/>
+  <img src="https://skillicons.dev/icons?i=mongodb,mysql" alt="MongoDB MySQL"/>
 </p>
 
 ### Tools & Platforms
